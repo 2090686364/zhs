@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//e/Desktop/fuckZHS-master/**)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('fuckzhs/main.py'\\).read\\(\\)\\); print\\('main.py: OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('fuckzhs/__main__.py'\\).read\\(\\)\\); print\\('__main__.py: OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('fuckzhs/main.py', encoding='utf-8'\\).read\\(\\)\\); print\\('main.py: OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('fuckzhs/__main__.py', encoding='utf-8'\\).read\\(\\)\\); print\\('__main__.py: OK'\\)\")",
+      "Bash(python -c \"from fuckzhs.main import main; print\\('Import OK, main\\(\\) =', main\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('fuckzhs/main.py', encoding='utf-8'\\).read\\(\\)\\); print\\('语法检查 OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('fuckzhs/main.py', encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(python -c \"from fuckzhs.api.polymas import PolymasAPIClient; print\\('OK'\\)\")",
+      "Bash(python -c ' *)",
+      "WebFetch(domain:hike-teaching-center.polymas.com)",
+      "Bash(ls \"E:/fuckZHS-master/fuckzhs/api/hike.py\" \"E:/fuckZHS-master/fuckzhs/course/hike.py\" \"E:/fuckZHS-master/fuckzhs/utils/sign.py\" 2>/dev/null && echo \"Files exist\")",
+      "Read(//e/fuckZHS-master/fuckzhs/api/**)",
+      "Bash(ls \"E:/fuckZHS-master/\" 2>/dev/null || echo \"Directory not found\")",
+      "Read(//e/fuckZHS-master/**)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('api/hike.py', doraise=True\\); print\\('OK'\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('utils/sign.py', doraise=True\\); print\\('OK'\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('course/hike.py', doraise=True\\); print\\('OK'\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('ui/qr_display.py', doraise=True\\); print\\('OK'\\)\")"
+    ]
+  }
+}
